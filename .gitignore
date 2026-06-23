@@ -1,0 +1,71 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environment
+
+venv/
+.env/
+.venv/
+env/
+
+# Environment variables / secrets
+
+.env
+.env.*
+!.env.example
+
+# FastAPI / Uvicorn
+
+*.log
+
+# Database / local files
+
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL dumps / backups
+
+*.sql
+*.dump
+*.backup
+
+# IDEs
+
+.idea/
+.vscode/
+
+# Windows
+
+Thumbs.db
+desktop.ini
+
+# macOS
+
+.DS_Store
+
+# Testing / coverage
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking / cache
+
+.mypy_cache/
+.ruff_cache/
+
+# Build / packaging
+
+build/
+dist/
+*.egg-info/
+
+# Alembic optional local files
+
+alembic.ini.bak
